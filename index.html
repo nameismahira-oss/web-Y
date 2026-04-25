@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Pesan Yama</title>
+    <style>
+        body {
+            font-family: Arial;
+            text-align: center;
+            background: #f0f0f0;
+            padding-top: 100px;
+        }
+
+        #text {
+            font-size: 22px;
+            white-space: pre-line;
+        }
+    </style>
+</head>
+<body>
+
+<div id="text"></div>
+
+<script>
+let pesan = [
+"Halo, Yama",
+"Apa kabar?",
+"Aku ingin kamu tahu sesuatu tentang diriku",
+"maafkan aku sebelumnya kalau aku menganggap masalah kita sudah clear semuanya, ternyata bagimu belum selesai",
+"kamu tahu, soal ini kamu lebih pintar, jauh lebih pintar dariku, bukan, aku percaya akademikmu jauh lebih pintar dariku",
+"dan... semoga bukan hanya aku yg menganggap kita sahabat, tapi kamu juga",
+"tidak mengapa, jika kau tidak menganggapku sebagai sahabat, aku kecewa?, jujur bahkan sampai sekarang aku belum betul betul paham apa itu kecewa, mungkin suatu saat aku baru paham apa itu kecewa",
+"banyak hal yang inginku ceritakan padamu",
+"tapi... aku tidak tahu harus memulai dari mana",
+
+"maaf Yama, I'm tired, maaf Yama, I'm tired, aku cuman capek sama tuntutan umiku untuk menjadi sempurna di semua hal akademik, aku capek setiap hari dibanding bandingin sama orang lain,aku capek nilaiku enggak setara sama usahaku, aku capek perasaanku di samakan sama semua anak laki lakinya, aku capek umiku selalu nuntut aku untuk nilai yang sempurna, karena dia merasa aku tidak sepintar kakak laki lakiku, dan aku capek dituntut serba bisa sama abiku, karena dia merasa aku lebih pintar dari kakak laki lakiku, aku capek kepercayaanku kepada manusia selalu di sia siakan seperti sampah, aku capek proses dan usahaku selalu di sepelekan, aku capek ortuku selalu minta dimengerti tapi mereka tidak berusaha mengerti anaknya, aku capek jadi pelampiasan emosi ortuku kalo mereka lagi marah atau lagi capek, aku capek nangis di kolong meja karena ortuku betengkar karna adekku, aku capek rumahku sekarang lebih sering jadi seperti neraka, aku capek jadi anak perempuan sendiri, aku capek pikiranku selalu berisik, aku capek aku selalu overtinkking walau hal kecil, aku capek sama pola pikir umiku, aku capek selalu dituntut ambil jalan kedokteran, aku capek jadi SEMPURNA, rumahku BERISIK, I'M TIRED, aku selalu berharap mempunyai RUMAH yang  TENANG, dan masih banyak lagi",    
+
+"kamu tahu, jika kamu masih ingat aku pernah bilang aku suka langit dan awan, dan aku pernah bilang aku enggak punya buku diary, itu ada benarnya dan ada salahnya juga, aku punya, tapi bukan dalam bentuk tulisan, tapi dalam bentuk gambaran, aku merangkai diaryku dalam pikiranku sendiri, dan setiap aku melihat langit aku membuka kenangan kenangan indah dalam diaryku",
+"kamu tahu, kenapa aku menyukai matematika, ya... karena mereka hanyalah sebuah angka yang tersusun, hanyalah angka yang tidak berisik, walau hanya 1 angka mempunyai pengaruh yang besar, makna yang dalam, tidak seperti huruf yang kadang kala disusun dengan panjang lebar hanya untuk sebuah kebohongan,",
+"kamu tahu, kenapa aku belajar sesuatu yang diluar pelajaran sekolah, enggak semua pelajaran ada di sekolah, dan.. aku lumayan haus yang namanya ilmu pengetahuan, aku belajar sesuatu yang buat aku penasaran dan tertarik, sayangnya karna ini aku lebih susah fokus mendalami satu persatu, karena pasti ada sesuatu yang bikin aku penasaran, tuntutan, dan ambisiku besar",
+"tapi kalo dipikir pikir kayaknya aku jahat banget, kemungkinan besar si A itu cuman pelampiasanku doang deh... wkwkwk", 
+"kamu tahu ga Yam, kenapa tiba tiba aku buat grup aku, kamu, kak Zaky, ya.. karena aku tahu kalian chattan berdua dan kamu ga ngasih tahu yang kamu kasih tahu kak zaky, dan kak zaky ga ngasih tahu aku apa yang kamu kasih tahu, aku ga suka, maaf egois hehehe, dan kamu tahu, aku sayang banget sama kakak kakaku, dari dulu aku selalu berusaha jauhin dia sama perempuan lain, tapi sekarang semakin aku berusaha, semakin banyak perempuan yang deket sama dia, dulu aku udah bahagia di pikirannya ga ada perempuan lain, dia selalu ngeratuin aku, dan cerita ke aku, tapi cerita seriusnya pertama malah si Z itu, ngeselin banget, masih mending dia seharian sibuk main game, dari pada mikirin si Z itu, bakal kumusuhin perempuan yang deket sama kakakku, termasuk kamu kalo iya",
+"kayaknya ini dulu deh yang bisa kuceritain kekamu, kamu juga utang cerita loh.. ke aku, cerita apa aja yang penting, penting",
+"seharusnya kamu sudah paham apa alasanku tidak pernah membiarkan kelas berisik, cukup dirumah yang berisik, dan seharusnya kamu sudah paham kenapa aku tertutup, kenapa aku malas cerita panjang lebar, dan kenapa kalo nilaiku enggak seratus, aku enggak senyum, jangan beri tahu SIAPA PUN, tolong jangan sia siakan kepercayaanku kepadamu seperti sampah",
+"aku minta maaf jika aku menggagu kehidupanmu",
+];
+
+let i = 0;
+
+function tampil() {
+    if (i < pesan.length) {
+        document.getElementById("text").innerHTML += pesan[i] + "<br>";
+        i++;
+        setTimeout(tampil, 1000); // muncul tiap 2000 detik
+    }
+}
+
+tampil();
+</script>
+
+</body>
+</html>
